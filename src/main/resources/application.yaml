@@ -4,13 +4,6 @@ spring:
   config:
     import: optional:file:.env[.properties]
 
-  ai:
-    google:
-      genai:
-        chat:
-          model: gemini-3.1-flash-lite
-        api-key: ${GOOGLE_AI_API_KEY}
-
   datasource:
     url: jdbc:postgresql://localhost:5432/medassistant
     username: postgres
